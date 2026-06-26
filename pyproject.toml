@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clearclaw"
+version = "1.0.0"
+description = "ClearClaw - 基于有状态图机与零信任沙盒的白盒可控企业级智能体工作台"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "langchain-core",
+    "langchain-openai",
+    "langgraph",
+    "prompt-toolkit",
+    "rich",
+    "python-dotenv"
+]
+
+[project.scripts]
+clearclaw = "entry.cli:main"
+
+[tool.setuptools]
+packages = ["core", "entry"]

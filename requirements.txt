@@ -1,0 +1,25 @@
+# CLI 交互
+typer>=0.9.0                  # 基于类型注解构建 CLI 应用（底层依赖 Click）
+questionary>=2.0.0            # 交互式命令行提示（选择题、输入框等）
+rich>=13.0.0                  # 终端富文本输出（表格、进度条、语法高亮、Markdown 渲染）
+prompt_toolkit>=3.0.0         # 高级命令行交互（自动补全、多行编辑、语法高亮）
+
+# 环境配置
+python-dotenv>=1.0.0          # 从 .env 文件加载环境变量
+
+# LangChain 生态
+langchain-core>=0.2.0         # LangChain 核心抽象（BaseChatModel、Tool、Message 等基类）
+langgraph>=0.1.0              # 构建有状态的 LLM 多角色工作流（图结构编排 Agent）
+langchain>=0.2.0              # LangChain 主包（Chains、Agents、检索等高层封装）
+langchain-openai>=0.1.0       # LangChain 与 OpenAI 的适配层（ChatOpenAI 等）
+
+# LLM 提供商 SDK
+openai>=1.0.0                 # OpenAI 官方 Python SDK（GPT-4、嵌入、TTS 等 API 调用）
+anthropic>=0.18.0             # Anthropic 官方 Python SDK（Claude 系列模型 API 调用）
+
+# 数据存储
+aiosqlite>=0.19.0             # 异步 SQLite 数据库驱动（基于 asyncio）
+langgraph-checkpoint-sqlite>=3.0.0  # LangGraph 的 SQLite 检查点存储（持久化工作流状态）
+
+# 工具支持
+pydantic>=2.0.0               # 数据校验与序列化（类型注解驱动的模型定义）
